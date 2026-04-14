@@ -1,0 +1,109 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* Cabeçalho e Menu */
+header {
+    background-color: #003366; /* Azul escuro da imagem */
+    padding: 10px 0;
+    position: relative;
+    border-bottom: 5px solid #002244;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-right: 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Logo (Posicionada como na imagem) */
+.logo-container {
+    position: absolute;
+    left: 50px;
+    top: -20px;
+}
+
+.logo {
+    width: 120px;
+    background: white;
+    padding: 10px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+.hero {
+    margin-top: 80px;
+}
+
+.hero h1 {
+    font-size: 24px;
+    margin-bottom: 0;
+    color: #333;
+}
+
+.main-title {
+    font-size: 50px;
+    color: #003366;
+    margin-top: 0;
+    font-weight: bold;
+}
+
+/* Cartões */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    display: inline-block;
+    padding: 20px;
+    color: white;
+}
+
+.blue-box { background-color: #003366; }
+.black-box { background-color: #000; }
+
+.bottom-bar {
+    height: 15px;
+    background: linear-gradient(to right, #002244, #004488);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
